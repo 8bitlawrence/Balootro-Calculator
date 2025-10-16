@@ -1,0 +1,43 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balootro Calculator</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <h1>Balootro Calculator</h1>
+  <br><br>
+  <p>Your Chips:</p>
+  <div class="chips-display"></div>
+  <div class="checkbox-row">
+    <input type="checkbox" id="pocket" onclick="fpocket()">
+    <label for="pocket">Pocket</label>
+  </div>
+  <div class="checkbox-row">
+    <input type="checkbox" id="twomultiply" onclick="ftwomultiply()">
+    <label for="twomultiply">x2 Mult</label>
+  </div>
+  <div class="checkbox-row">
+    <input type="checkbox" id="threemultiply" onclick="fthreemultiply()">
+    <label for="threemultiply">x3 Mult</label>
+  </div>
+  <div class="checkbox-row">
+    <input type="checkbox" id="fourmultiply" onclick="ffourmultiply()">
+    <label for="fourmultiply">x4 Mult</label>
+  </div>
+  <button class="plus1" onclick="fplus1()">+1</button> <button class="minus1" onclick="fminus1()">-1</button> <button class="reset" onclick="freset()">Reset Chips</button><br>
+  <button class="pair" onclick="fpair()">Pair</button><br>
+  <button class="twopair" onclick="ftwopair()">Two Pair</button><br>
+  <button class="threepair" onclick="fthreepair()">Three Pair</button><br>
+  <button class="fourpair" onclick="ffourpair()">Four Pair</button><br>
+  <button class="threeofakind" onclick="fthreeofakind()">Three of a Kind</button><br>
+  <button class="straight" onclick="fstraight()">Straight</button><br>
+  <button class="flush" onclick="fflush()">Flush</button><br>
+  <button class="fullhouse" onclick="ffullhouse()">Full House</button><br>
+  <button class="fourofakind" onclick="ffourofakind()">Four of a Kind</button><br>
+  <button class="straightflush" onclick="fstraightflush()">Straight Flush</button><br>
+  <button class="royalflush" onclick="froyalflush()">Royal Flush</button><br>
+  <script src="index.js"></script>
+</body>
+</html>

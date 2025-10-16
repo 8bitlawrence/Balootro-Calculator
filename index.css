@@ -1,0 +1,30 @@
+h1 {
+  text-align: center;
+  color: #000000;
+}
+
+.chips-display {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000000;
+}
+
+/* Layout for checkbox + label rows */
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* space between checkbox and its label */
+  margin: 0.35rem 0; /* vertical spacing between rows */
+}
+
+/* Make the label clearer and avoid overlap */
+.checkbox-row label {
+  margin-left: 0.2rem;
+  white-space: nowrap;
+}
+
+/* Slightly larger click targets */
+.checkbox-row input[type="checkbox"] {
+  width: 1.15em;
+  height: 1.15em;
+}
